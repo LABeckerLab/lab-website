@@ -1,14 +1,11 @@
 ---
 ---
 
-# Lab Website Template
+# Aberrant RNA interactions in aging and neurodegeneration
 
-[Lab Website Template](https://github.com/greenelab/lab-website-template) is an easy-to-use, flexible website template for [labs](https://www.greenelab.com/).
-Spend less time worrying about managing a website and citations, and more time running your lab.
+RNAs don’t just encode proteins. They can have other important functional roles in the cell, including through altering the competitive interaction network of proteins and RNAs and through providing a scaffold for subcellular structures, such as biomolecular condensates. In the aging brain, aberrant RNA species, interactions, and subcellular organization can impair RNA regulation and may drive protein aggregation in neurodegenerative diseases. The Becker lab develops and applies genomics approaches to identify pathological RNA phenotypes in neurons and uncover strategies to reverse them.
 
 {% include section.html %}
-
-## Highlights
 
 {% capture text %}
 
@@ -16,8 +13,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include button.html
-  link="research"
-  text="See our publications"
+  link="contact"
+  text="Find us"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -28,8 +25,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 {%
   include feature.html
   image="images/photo.jpg"
-  link="research"
-  title="Our Research"
+  link="contact"
+  title="Location"
   text=text
 %}
 
@@ -52,7 +49,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
   include feature.html
   image="images/photo.jpg"
   link="projects"
-  title="Our Projects"
+  title="Projects"
   flip=true
   style="bare"
   text=text
@@ -64,8 +61,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include button.html
-  link="team"
-  text="Meet our team"
+  link="research"
+  text="See our publications"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -76,7 +73,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 {%
   include feature.html
   image="images/photo.jpg"
-  link="team"
-  title="Our Team"
+  link="research"
+  title="Research"
   text=text
 %}
