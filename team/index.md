@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-Now Hiring!
+<p class="center">Now Hiring!</p>
 
 {% include section.html %}
 
