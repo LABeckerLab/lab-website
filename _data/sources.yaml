@@ -2,6 +2,7 @@
 # ORCID papers are pulled in automatically every Monday; entries here are added on top.
 
 - id: doi:10.1016/j.molcel.2023.08.006
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S1097276523006421-fx1.jpg
 
 - id: doi:10.1038/nature22038
 
@@ -21,3 +22,22 @@
     - Clifford P. Brangwynne
   publisher: In preparation
   date: 2026-01-01
+
+# Thumbnails for papers pulled in from ORCID
+- id: doi:10.1101/2025.04.19.649570
+  image: images/paper-becker-2025.jpg
+
+- id: doi:10.1101/2025.08.08.669189
+  image: images/paper-sen-2025.jpg
+
+- id: doi:10.1016/j.cell.2023.08.032
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S0092867423009650-fx1.jpg
+
+- id: doi:10.1016/j.cels.2020.03.003
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S2405471220301095-fx1.jpg
+
+- id: doi:10.1016/j.neuron.2018.05.002
+  image: https://ars.els-cdn.com/content/image/1-s2.0-S089662731830374X-gr1.jpg
+
+- id: doi:10.7554/eLife.09853
+  image: https://iiif.elifesciences.org/lax:09853%2Felife-09853-fig1-v1.tif/full/863,/0/default.webp
