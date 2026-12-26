@@ -24,7 +24,7 @@ The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neuro
 
 {%
   include feature.html
-  image="https://www.neurology.columbia.edu/sites/default/files/styles/cola_media_800/public/media/general/2024-10/the_carol_and_gene_ludwig_center_for_research_on_neurodegeneration_vertical_blue.png?itok=rYmTOEm8"
+  image="images/ludwig-center.png"
   link="contact"
   title="Location"
   text=text
