@@ -20,6 +20,7 @@ layout: default
 
 {{ content }}
 
+{% unless page.video %}
 {% assign aliases = page.aliases
   | default: page.name
   | default: page.title
@@ -49,3 +50,4 @@ layout: default
   </a>
 </p>
 -->
+{% endunless %}
