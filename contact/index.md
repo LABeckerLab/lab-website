@@ -21,12 +21,14 @@ If you're already in Columbia University's VIBRE PhD program in any track, pleas
 
 **Postdoctoral fellow, technician, and prospective graduate student positions**
 
-Interested in joining the lab? Send a message and your CV (requires google account sign in). If you're a prospective PhD student, please also apply to Columbia's VIBRE graduate program. I have limited influence on admissions. Uploading a CV requires signing in to a Google account.
+Interested in joining the lab? Send a message and your CV (requires google account sign in).
+
+If you’re a prospective PhD student, please also apply to Columbia’s VIBRE graduate program. I have limited influence on admissions.
 
 {%
   include button.html
   icon="fa-regular fa-envelope"
-  text="Position inquiry form"
+  text="Position inquiry contact form"
   tooltip="Opens the position inquiry form, with CV upload"
   link="https://docs.google.com/forms/d/166E5dKsMkcyPR402GqGaiDq-aei3_WO0HIg4o_cce7I/viewform"
 %}
