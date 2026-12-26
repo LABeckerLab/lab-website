@@ -11,7 +11,7 @@
 
 <div class="portrait-wrapper">
   <a
-    {% if page.slug != member.slug %}
+    {% if page.slug != member.slug and member.video == nil %}
       href="{{ member.url | relative_url | uri_escape }}"
     {% endif %}
     class="portrait"
@@ -22,13 +22,26 @@
       {% include icon.html icon=type.icon %}
     {% endif %}
 
-    <img
-      src="{{ member.image | relative_url | uri_escape }}"
-      class="portrait-image"
-      alt="member portrait"
-      loading="lazy"
-      {% include fallback.html %}
-    >
+    {% if member.video %}
+      <video
+        src="{{ member.video | relative_url | uri_escape }}"
+        poster="{{ member.image | relative_url | uri_escape }}"
+        class="portrait-image"
+        autoplay
+        loop
+        muted
+        playsinline
+        aria-label="member portrait"
+      ></video>
+    {% else %}
+      <img
+        src="{{ member.image | relative_url | uri_escape }}"
+        class="portrait-image"
+        alt="member portrait"
+        loading="lazy"
+        {% include fallback.html %}
+      >
+    {% endif %}
 
     {% if member.name %}
       <span class="portrait-name">
