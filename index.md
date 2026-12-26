@@ -9,7 +9,7 @@ RNAs don’t just encode proteins. They can have other important functional role
 
 {% capture text %}
 
-Join our team as a postdoctoral fellow or as a graduate student through Columbia's VIBRE program.
+Join our team as a PhD student through Columbia's VIBRE program, a Postdoctoral Fellow, or a technician.
 
 {%
   include button.html
