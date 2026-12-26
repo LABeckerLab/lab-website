@@ -62,6 +62,7 @@ sass:
 
 # force jekyll to include certain files/folders
 include:
+  - .nojekyll
   - _styles
   - _scripts
 
