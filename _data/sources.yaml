@@ -27,7 +27,7 @@
 
 # Thumbnails for papers pulled in from ORCID
 - id: doi:10.1101/2025.04.19.649570
-  image: images/paper-becker-2025.jpg
+  image: images/paper-rna-sprite-2025.jpg
 
 - id: doi:10.1101/2025.08.08.669189
   image: images/paper-sen-2025.jpg
