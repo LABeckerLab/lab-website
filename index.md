@@ -50,6 +50,7 @@ The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neuro
 {%
   include feature.html
   image="images/ludwig-center.png"
+  fit="contain"
   link="contact"
   title="Location"
   text=text
