@@ -14,7 +14,7 @@
     <img
       src="{{ include.image | relative_url | uri_escape }}"
       loading="lazy"
-      {% if include.fit %}style="object-fit: {{ include.fit }};"{% endif %}
+      {% if include.fit %}style="object-fit: {{ include.fit }}; padding: 1.5rem; box-sizing: border-box; background: white;"{% endif %}
       alt="{{ include.title | default: "feature image" | regex_strip }}"
       {% include fallback.html %}
     >
