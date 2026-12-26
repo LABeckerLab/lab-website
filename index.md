@@ -9,7 +9,7 @@ RNAs don’t just encode proteins. They can have other important functional role
 
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neurodegeneration and The Department of Neurology at Columbia University. We're located in the new Roy and Diana Vagelos Innovation Laboratories in upper Manhattan.
 
 {%
   include button.html
@@ -24,7 +24,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="https://www.neurology.columbia.edu/sites/default/files/styles/cola_media_800/public/media/general/2024-10/the_carol_and_gene_ludwig_center_for_research_on_neurodegeneration_vertical_blue.png?itok=rYmTOEm8"
   link="contact"
   title="Location"
   text=text
