@@ -51,7 +51,7 @@
   orcid: 0000-0003-3034-6742
   plugin: sources.py
   file: sources.yaml
-  image: images/paper-becker-2025.jpg
+  image: images/paper-rna-sprite-2025.jpg
 - id: doi:10.1016/j.cell.2023.08.032
   title: A disordered region controls cBAF activity via condensation and partner recruitment
   authors:
