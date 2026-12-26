@@ -7,9 +7,9 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+For inquiries about postdoctoral fellow positions, your postdoctoral instructions go here.
+
+Interested in joining the lab as a PhD student? If you're already in the VIBRE program in any track, please send me a message, and I'd be happy to set up a meeting. Otherwise, please apply to Columbia's VIBRE graduate program. Feel free to send me a message and your CV, but I have limited influence on admissions.
 
 {%
   include button.html
