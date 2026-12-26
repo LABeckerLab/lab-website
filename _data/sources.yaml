@@ -46,3 +46,6 @@
 
 - id: doi:10.4161/worm.19148
   image: images/paper-worm-2012.jpg
+
+- id: doi:10.1038/d41586-018-07141-2
+  image: images/paper-nature-nv-2018.jpg
