@@ -45,6 +45,9 @@
       | where_exp: "page", "page.nav"
       | sort: "nav.order"
     %}
+    {% if page.url != "/" %}
+      <a href="{{ "/" | relative_url }}" data-tooltip="Home">Home</a>
+    {% endif %}
     {% for page in pages %}
       {% if page.nav %}
         <a
