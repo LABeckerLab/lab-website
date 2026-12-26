@@ -23,7 +23,7 @@ If you're already in Columbia University's VIBRE PhD program in any track, pleas
 
 Interested in joining the lab? Send a message and your CV (requires google account sign in).
 
-If you’re a prospective PhD student, please also apply to Columbia’s VIBRE graduate program. I have limited influence on admissions.
+If you’re a prospective PhD student, please also apply to [Columbia’s VIBRE graduate program](https://www.vagelos.columbia.edu/education/academic-programs/vagelos-institutes-biomedical-research-education). I have limited influence on admissions.
 
 {%
   include button.html
