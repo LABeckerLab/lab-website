@@ -15,8 +15,10 @@
   {% assign data = year.items %}
 
   {% if years.size > 1 %}
-    {{--}}<h3 id="{{ year.name }}">{{ year.name }}</h3>
     {% assign data = data | sort: "date" | reverse %}
+    {% if include.year-headings != false %}
+      {{--}}<h3 id="{{ year.name }}">{{ year.name }}</h3>
+    {% endif %}
   {% endif %}
 
   {% for d in data %}
