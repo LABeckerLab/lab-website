@@ -1,6 +1,6 @@
 # site properties and page defaults
 title: Becker Lab
-subtitle: RNA functional roles in aging and neurodegeneration
+subtitle:
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
 header: images/background.jpg
 footer: images/background.jpg
