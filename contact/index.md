@@ -28,7 +28,7 @@ If you’re a prospective PhD student, please also apply to [Columbia’s VIBRE 
 {%
   include button.html
   icon="fa-regular fa-envelope"
-  text="Position inquiry contact form"
+  text="All other positions inquiry form"
   tooltip="Opens the position inquiry form, with CV upload"
   link="https://docs.google.com/forms/d/166E5dKsMkcyPR402GqGaiDq-aei3_WO0HIg4o_cce7I/viewform"
 %}
