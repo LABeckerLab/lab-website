@@ -1,6 +1,6 @@
 ---
 name: Lindsay A. Becker
-image: images/photo.jpg
+image: images/lindsay-becker.jpg
 role: principal-investigator
 description: Assistant Professor of Neurology
 affiliation: Columbia University
