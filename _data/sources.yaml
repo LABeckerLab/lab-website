@@ -43,3 +43,6 @@
 
 - id: doi:10.7554/eLife.09853
   image: https://iiif.elifesciences.org/lax:09853%2Felife-09853-fig1-v1.tif/full/863,/0/default.webp
+
+- id: doi:10.4161/worm.19148
+  image: images/paper-worm-2012.jpg
