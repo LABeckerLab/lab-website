@@ -5,6 +5,7 @@
   image: https://ars.els-cdn.com/content/image/1-s2.0-S1097276523006421-fx1.jpg
 
 - id: doi:10.1038/nature22038
+  image: images/paper-nature-2017.jpg
 
 # Preprint version of the Mol Cell paper above, hidden to avoid a duplicate
 - id: doi:10.1101/2021.12.31.474660
