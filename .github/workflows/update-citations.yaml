@@ -54,7 +54,14 @@ jobs:
           python -m pip install --upgrade --requirement ./_cite/requirements.txt
 
       - name: Build updated citations
-        run: python _cite/cite.py
+        # retry, since Manubot occasionally returns a bad response that works on a second try
+        run: |
+          for attempt in 1 2 3; do
+            python _cite/cite.py && exit 0
+            echo "Attempt $attempt failed, retrying in 30 seconds"
+            sleep 30
+          done
+          exit 1
         timeout-minutes: 15
 
       - name: Check if citations changed
