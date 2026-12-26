@@ -7,16 +7,14 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-Please choose the form that best fits your inquiry.
-
 **Accepted and current VIBRE graduate students**
 
-If you're already in the VIBRE program in any track, please send me a message, and I'd be happy to set up a meeting.
+If you're already in Columbia University's VIBRE PhD program in any track, please send me a message, and I'd be happy to set up a meeting.
 
 {%
   include button.html
   icon="fa-regular fa-envelope"
-  text="VIBRE student form"
+  text="VIBRE student contact form"
   tooltip="Opens the VIBRE student contact form"
   link="https://docs.google.com/forms/d/1cqNVYoK76hi1JcGPNg5b1W6pKn1mYtH42o_ehS_8A9Y/viewform"
 %}
