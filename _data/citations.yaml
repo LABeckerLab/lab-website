@@ -75,23 +75,6 @@
   orcid: 0000-0003-3034-6742
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2021.12.31.474660
-  title: Viscoelastic RNA entanglement and advective flow underlie nucleolar form
-    and function
-  authors:
-  - Joshua A. Riback
-  - Jorine M. Eeftens
-  - Daniel S. W. Lee
-  - Sofia A. Quinodoz
-  - Lien Beckers
-  - Lindsay A. Becker
-  - Clifford P. Brangwynne
-  publisher: openRxiv
-  date: '2022-01-02'
-  link: https://doi.org/grm2hw
-  orcid: 0000-0003-3034-6742
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1016/j.cels.2020.03.003
   title: BraInMap Elucidates the Macromolecular Connectivity Landscape of Mammalian
     Brain
