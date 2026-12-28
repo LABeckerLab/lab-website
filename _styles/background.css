@@ -17,4 +17,9 @@
   z-index: -1;
 }
 
+header.background:before {
+  background-position: 50% 25%;
+  opacity: 0.45;
+}
+
 /*# sourceMappingURL=background.css.map */
