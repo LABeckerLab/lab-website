@@ -16,9 +16,9 @@ I’m interested in uncovering the roles that RNAs play in neurodegeneration and
 
 Outside of the lab, I enjoy trail jogging, rock climbing, audiobooks, and dinner parties with friends.
 
-<div class="left" markdown="1">
+<div class="left" style="font-size:0.85em" markdown="1">
 
-<h3 style="text-align:center">Funding</h3>
+<h3 style="text-align:center; font-size:1.1rem">Funding</h3>
 
 | NIA K22 Career Transition Award<br>Role: Principal Investigator | 2027-30 |
 | Target ALS Springboard Award (transition funding)<br>Role: Principal Investigator | 2026-28 |
@@ -26,13 +26,13 @@ Outside of the lab, I enjoy trail jogging, rock climbing, audiobooks, and dinner
 | HHMI Helen Hay Whitney Fellowship | 2020-23 |
 | National Science Foundation Graduate Research Fellowship | 2014-17 |
 
-<h3 style="text-align:center">Awards and Honors</h3>
+<h3 style="text-align:center; font-size:1.1rem">Awards and Honors</h3>
 
 | Future Values Fellow, Princeton University Center for Human Values | 2024-25 |
 | Barber Family ALS Research Award, ALS Association Golden West Chapter | 2018 |
 | Sammy Kuo Award in Neuroscience, Stanford Neurosciences Institute | 2017 |
 
-<h3 style="text-align:center">Outreach</h3>
+<h3 style="text-align:center; font-size:1.1rem">Outreach</h3>
 
 | Urban Promise Program Instructor (Trenton, NJ) | 2024-26 |
 | Princeton Chemical Biological Engineering After School Program Instructor | 2023 |
