@@ -1,4 +1,5 @@
 ---
+header: images/home-banner.jpg
 ---
 
 # Aberrant RNA interactions in aging and neurodegeneration
