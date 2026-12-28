@@ -24,7 +24,7 @@ Join our team as a PhD student through Columbia's VIBRE program, a Postdoctoral 
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/now-hiring.jpg"
   link="contact"
   title="Now Hiring!"
   flip=true
