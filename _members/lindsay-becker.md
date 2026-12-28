@@ -16,23 +16,27 @@ I’m interested in uncovering the roles that RNAs play in neurodegeneration and
 
 Outside of the lab, I enjoy trail jogging, rock climbing, audiobooks, and dinner parties with friends.
 
-| Funding | Years |
-| --- | --- |
+<div class="left" markdown="1">
+
+### Funding
+
 | NIA K22 Career Transition Award<br>Role: Principal Investigator | 2027-30 |
 | Target ALS Springboard Award (transition funding)<br>Role: Principal Investigator | 2026-28 |
 | R21 NIH Common Fund (DA056345)<br>PI: Prof. Cliff Brangwynne<br>Role: Conceived the ideas, primary author, leader of all project aims | 2022-24 |
 | HHMI Helen Hay Whitney Fellowship | 2020-23 |
 | National Science Foundation Graduate Research Fellowship | 2014-17 |
 
-| Awards and Honors | Years |
-| --- | --- |
+### Awards and Honors
+
 | Future Values Fellow, Princeton University Center for Human Values | 2024-25 |
 | Barber Family ALS Research Award, ALS Association Golden West Chapter | 2018 |
 | Sammy Kuo Award in Neuroscience, Stanford Neurosciences Institute | 2017 |
 
-| Outreach | Years |
-| --- | --- |
+### Outreach
+
 | Urban Promise Program Instructor (Trenton, NJ) | 2024-26 |
 | Princeton Chemical Biological Engineering After School Program Instructor | 2023 |
 | Stanford Brain Day Program Instructor (East Palo Alto and Palo Alto, CA) | 2014-18 |
 | Cardinal Green Sustainability Champion (founded lab recycling program) | 2017 |
+
+</div>
