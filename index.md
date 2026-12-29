@@ -24,7 +24,8 @@ Join our team as a PhD student through Columbia's VIBRE program, a Postdoctoral 
 
 {%
   include feature.html
-  image="images/now-hiring.jpg"
+  image="images/gcamp-poster.jpg"
+  video="images/gcamp.mp4"
   link="contact"
   title="Now Hiring!"
   flip=true
@@ -73,8 +74,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/gcamp-poster.jpg"
-  video="images/gcamp.mp4"
+  image="images/now-hiring.jpg"
   link="projects"
   title="Projects"
   flip=true
