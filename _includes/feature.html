@@ -9,8 +9,20 @@
       href="{{ include.link | relative_url | uri_escape }}"
     {% endif %}
     class="feature-image"
+    {% if include.video %}style="aspect-ratio: 1 / 1;"{% endif %}
     aria-label="{{ include.title | default: "feature link" | regex_strip }}"
   >
+    {% if include.video %}
+    <video
+      src="{{ include.video | relative_url | uri_escape }}"
+      poster="{{ include.image | relative_url | uri_escape }}"
+      autoplay
+      loop
+      muted
+      playsinline
+      aria-label="{{ include.title | default: "feature video" | regex_strip }}"
+    ></video>
+    {% else %}
     <img
       src="{{ include.image | relative_url | uri_escape }}"
       loading="lazy"
@@ -18,6 +30,7 @@
       alt="{{ include.title | default: "feature image" | regex_strip }}"
       {% include fallback.html %}
     >
+    {% endif %}
   </a>
   <div class="feature-text">
     {% if include.title %}

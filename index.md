@@ -73,7 +73,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/gcamp-poster.jpg"
+  video="images/gcamp.mp4"
   link="projects"
   title="Projects"
   flip=true
