@@ -1,15 +1,15 @@
 ---
 ---
 
-# Aberrant RNA interactions in aging and neurodegeneration
+# Restoring healthy RNA interactions in aging and neurodegeneration
 
-RNAs don’t just encode proteins. They can have other important functional roles in the cell, including through altering the competitive interaction network of proteins and RNAs and through providing a scaffold for subcellular structures, such as biomolecular condensates. In the aging brain, aberrant RNA species, interactions, and subcellular organization can impair RNA regulation and may drive protein aggregation in neurodegenerative diseases. The Becker lab develops and applies genomics approaches to identify pathological RNA phenotypes in neurons and uncover strategies to reverse them.
+RNAs do more than encode proteins. For instance, they can provide a structural scaffold for biomolecular condensates or alter the competitive interaction network of proteins and RNAs in the cell. In the aging brain, abnormal RNA species, interactions, and subcellular organization can disrupt RNA regulation and may promote protein aggregation in neurodegenerative diseases. The Becker lab develops and applies high-throughput sequencing-based approaches to discover the mechanisms of cytoplasmic RNA regulation in neurons, identify pathological RNA phenotypes, and uncover therapeutic strategies to rescue RNA regulation in aging and neurodegeneration.
 
 {% include section.html %}
 
 {% capture text %}
 
-Join our team as a PhD student through Columbia's VIBRE program, a Postdoctoral Fellow, or a technician.
+Join our team as a PhD student through Columbia’s VIBRE program, a Postdoctoral Fellow, or a technician.
 
 {%
   include button.html
@@ -35,7 +35,7 @@ Join our team as a PhD student through Columbia's VIBRE program, a Postdoctoral 
 
 {% capture text %}
 
-The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neurodegeneration and The Department of Neurology at Columbia University. We're located in the new Roy and Diana Vagelos Innovation Laboratories in upper Manhattan.
+The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neurodegeneration and The Department of Neurology at Columbia University. We’re located in the new Roy and Diana Vagelos Innovation Laboratories at CUIMC in upper Manhattan.
 
 {%
   include button.html
@@ -59,7 +59,7 @@ The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neuro
 
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+We’re using molecular biology, new sequencing-based technologies, and advanced computational analysis to investigate RNA function in healthy and degenerating neurons.
 
 {%
   include button.html
