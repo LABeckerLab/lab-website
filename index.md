@@ -2,7 +2,7 @@
 ---
 
 # Restoring healthy RNA interactions in aging and neurodegeneration
-{: style="font-size: 1.05rem;"}
+{: style="font-size: var(--large);"}
 
 RNAs do more than encode proteins. For instance, they can provide a structural scaffold for biomolecular condensates or alter the competitive interaction network of proteins and RNAs in the cell. In the aging brain, abnormal RNA species, interactions, and subcellular organization can disrupt RNA regulation and may promote protein aggregation in neurodegenerative diseases. The Becker lab develops and applies high-throughput sequencing-based approaches to discover the mechanisms of cytoplasmic RNA regulation in neurons, identify pathological RNA phenotypes, and uncover therapeutic strategies to rescue RNA regulation in aging and neurodegeneration.
 
