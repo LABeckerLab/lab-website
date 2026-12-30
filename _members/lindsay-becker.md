@@ -34,7 +34,7 @@ Outside of the lab, I enjoy trail jogging, rock climbing, audiobooks, and dinner
 
 <h3 style="text-align:center; font-size:1.1rem; margin:1.5rem 0 0.25rem">Outreach</h3>
 
-| Urban Promise Program Instructor (Trenton, NJ) | 2024-26 |
+| UrbanPromise Program Instructor (Trenton, NJ) | 2024-26 |
 | Princeton Chemical Biological Engineering After School Program Instructor | 2023 |
 | Stanford Brain Day Program Instructor (East Palo Alto and Palo Alto, CA) | 2014-18 |
 | Cardinal Green Sustainability Champion (founded lab recycling program) | 2017 |

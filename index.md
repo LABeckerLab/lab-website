@@ -36,7 +36,7 @@ Join our team as a PhD student through Columbia’s VIBRE program, a Postdoctora
 
 {% capture text %}
 
-The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neurodegeneration and The Department of Neurology at Columbia University. We’re located in the new Roy and Diana Vagelos Innovation Laboratories at CUIMC in upper Manhattan.
+The Becker lab is part of The Carol and Gene Ludwig Center for Research on Neurodegeneration and the Department of Neurology at Columbia University. We’re located in the new Roy and Diana Vagelos Innovation Laboratories at CUIMC in upper Manhattan.
 
 {%
   include button.html

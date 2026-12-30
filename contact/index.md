@@ -2,7 +2,7 @@
 title: Contact
 nav:
   order: 4
-  tooltip: Email, address, and location
+  tooltip: Contact forms
 ---
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
@@ -25,7 +25,7 @@ If you're already in Columbia University's VIBRE PhD program in any track, pleas
 
 **Postdoctoral fellow, technician, and prospective graduate student positions**
 
-Interested in joining the lab? Send a message and your CV (requires google account sign in).
+Interested in joining the lab? Send a message and your CV (requires Google account sign-in).
 
 If you’re a prospective PhD student, please also apply to [Columbia’s VIBRE graduate program](https://www.vagelos.columbia.edu/education/academic-programs/vagelos-institutes-biomedical-research-education). I have limited influence on admissions.
 
