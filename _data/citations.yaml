@@ -187,8 +187,8 @@
   file: sources.yaml
   image: https://iiif.elifesciences.org/lax:09853%2Felife-09853-fig1-v1.tif/full/863,/0/default.webp
 - id: doi:10.4161/worm.19148
-  title: Coordination of behavioral hierarchies during environmental transitions in<i>Caenorhabditis
-    elegans</i>
+  title: Coordination of behavioral hierarchies during environmental transitions in
+    <i>Caenorhabditis elegans</i>
   authors:
   - "Andr\xE9s G. Vidal-Gadea"
   - Scott Davis
