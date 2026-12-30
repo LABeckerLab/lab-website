@@ -9,7 +9,7 @@ nav:
 
 {% capture text %}
 
-RNA condensates can nucleate pathological protein aggregates, similar to those seen in neurodegeneration. Conversely, some RNAs can act as chaperones and inhibit protein aggregation. We’re investigating what are the RNA phenotypes that promote versus inhibit protein aggregation and toxicity in neurons.
+RNA condensates can nucleate pathological protein aggregates, similar to those seen in neurodegeneration. Conversely, some RNAs can act as chaperones and inhibit protein aggregation. We’re investigating the difference between RNA phenotypes that promote versus inhibit protein aggregation and toxicity in neurons.
 
 {% endcapture %}
 
